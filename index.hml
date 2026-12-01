@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#111;overflow:hidden}
+  img{max-width:90%;height:auto;animation:chuyenDong 3s ease-in-out infinite}
+  @keyframes chuyenDong{0%,100%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.06) rotate(2deg)}}
+</style>
+</head>
+<body><img src="TEN_ANH.jpg"></body>
+</html>
